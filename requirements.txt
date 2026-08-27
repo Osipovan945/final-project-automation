@@ -1,0 +1,9 @@
+selenium==4.23.1
+requests==2.32.3
+pytest==8.3.2
+allure-pytest==2.13.5
+python-dotenv==1.0.1
+
+black==24.8.0
+isort==5.13.2
+flake8==7.1.1
