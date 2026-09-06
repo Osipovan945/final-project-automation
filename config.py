@@ -20,7 +20,7 @@ YOUGILE_PASSWORD: str = os.getenv("YOUGILE_PASSWORD", "")
 
 # ==================== общие настройки Selenium ====================
 IMPLICIT_WAIT: int = 5  # секунды на неявное ожидание элементов
-EXPLICIT_WAIT: int = 10  # секунды на явное ожидание условий
+EXPLICIT_WAIT: int = 15  # секунды на явное ожидание условий
 
 
 def check_required_env_for(mode: str) -> None:

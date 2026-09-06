@@ -23,9 +23,6 @@ pytestmark = pytest.mark.ui
 @allure.story("Авторизация")
 @allure.title("Успешная авторизация с корректными логином и паролем")
 def test_successful_login(driver: WebDriver) -> None:
-    with allure.step("Открыть страницу авторизации YouGile"):
-        driver.get(YOUGILE_BASE_URL)
-
     with allure.step("Ввести корректные логин и пароль и войти"):
         login_page.login(driver, YOUGILE_LOGIN, YOUGILE_PASSWORD)
 
@@ -40,9 +37,6 @@ def test_successful_login(driver: WebDriver) -> None:
 @allure.story("Авторизация")
 @allure.title("Авторизация с неверным паролем показывает ошибку")
 def test_login_with_wrong_password(driver: WebDriver) -> None:
-    with allure.step("Открыть страницу авторизации YouGile"):
-        driver.get(YOUGILE_BASE_URL)
-
     with allure.step("Ввести верный логин и неверный пароль"):
         login_page.login(driver, YOUGILE_LOGIN, "wrong_password_123")
 

@@ -8,6 +8,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.remote.webdriver import WebDriver
 
 from helpers import click, is_visible, type_text
+from config import YOUGILE_BASE_URL
 
 ENTRY_LOGIN_BUTTON = (By.XPATH, "//a[@role='button' and text()='Войти']")
 EMAIL_INPUT = (By.CSS_SELECTOR, "input[placeholder='example@mail.ru']")
@@ -16,8 +17,9 @@ LOGIN_BUTTON = (By.XPATH, "//div[text()='Войти']")
 ERROR_MESSAGE = (By.CSS_SELECTOR, ".login-error")
 
 
-@allure.step("Открыть форму входа (кнопка 'Вход' на главной странице)")
+@allure.step("Открыть страницу авторизации YouGile и форму входа")
 def open_login_form(driver: WebDriver) -> None:
+    driver.get(YOUGILE_BASE_URL)
     click(driver, ENTRY_LOGIN_BUTTON)
 
 
