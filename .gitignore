@@ -156,6 +156,10 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+__pycache__/
+.pytest_cache/
+allure-results/
+allure-report/
 
 # Spyder project settings
 .spyderproject
